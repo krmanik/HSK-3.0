@@ -1981,7 +1981,7 @@
 看起來,看起来,kànqǐlái,"it looks as if, on the face of it, it appears, it seems, ostensibly, seemingly, apparently, it look as if"
 規範,规范,guīfàn,"constraint, norm"
 演奏,演奏,yǎnzòu,give instrumental performance
-癌症,癌症,yánzhèng,"carcinomatosis, cancer"
+癌症,癌症,áizhèng,"carcinomatosis, cancer"
 藝術家,艺术家,yìshùjiā,"poet, creative person, longhair, artist, painter"
 過,过,guò,"too, excessively"
 得以,得以,déyǐ,"can, so that...can(may)..."
@@ -2764,7 +2764,7 @@
 生理,生理,shēnglǐ,"physiological, peristalsis, autacoid, endocrinology, chyle, diastole, chyme, physiology, phagocyte"
 月亮,月亮,yuèliàng,"moonlight, Cynthia, moon, lune, Phoebe, Diana, lunar"
 輸出,输出,shūchū,export
-癌,癌,yán,"tumor, sarcoma, leukemia, cancerous, melanoma, malignant tumor, cancer, malignancy, neoplasm, carcinoma"
+癌,癌,ái,"tumor, sarcoma, leukemia, cancerous, melanoma, malignant tumor, cancer, malignancy, neoplasm, carcinoma"
 溫暖,温暖,wēnnuǎn,warm
 動機,动机,dòngjī,"motif, need, reason, instance, ground, incentive, signal, intention, motive, motivation, inducement, cause"
 連,连,lián,"in succession, one after another"
